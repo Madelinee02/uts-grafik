@@ -1,0 +1,78 @@
+#,KODE PROVINSI KABUPATEN KOTA,NAMA PROVINSI KABUPATEN KOTA,Nama Komponen UPLM,Nilai Komponen UPLM (Poin),Tahun
+1,5200,Provinsi Nusa Tenggara Barat,Pemerataan Layanan Perpustakaan (UPLM1),0.37,2024
+2,5201,Kabupaten Lombok Barat,Pemerataan Layanan Perpustakaan (UPLM1),0.42,2024
+3,5202,Kabupaten Lombok Tengah,Pemerataan Layanan Perpustakaan (UPLM1),0.24,2024
+4,5203,Kabupaten Lombok Timur,Pemerataan Layanan Perpustakaan (UPLM1),0.29,2024
+5,5204,Kabupaten Sumbawa,Pemerataan Layanan Perpustakaan (UPLM1),0.5,2024
+6,5205,Kabupaten Dompu,Pemerataan Layanan Perpustakaan (UPLM1),0.27,2024
+7,5206,Kabupaten Bima,Pemerataan Layanan Perpustakaan (UPLM1),0.34,2024
+8,5207,Kabupaten Sumbawa Barat,Pemerataan Layanan Perpustakaan (UPLM1),0.51,2024
+9,5208,Kabupaten Lombok Utara,Pemerataan Layanan Perpustakaan (UPLM1),0.46,2024
+10,5271,Kota Mataram,Pemerataan Layanan Perpustakaan (UPLM1),0.84,2024
+11,5272,Kota Bima,Pemerataan Layanan Perpustakaan (UPLM1),0.55,2024
+12,5200,Provinsi Nusa Tenggara Barat,Ketercukupan Koleksi (UPLM2),0.2,2024
+13,5201,Kabupaten Lombok Barat,Ketercukupan Koleksi (UPLM2),0.19,2024
+14,5202,Kabupaten Lombok Tengah,Ketercukupan Koleksi (UPLM2),0.04,2024
+15,5203,Kabupaten Lombok Timur,Ketercukupan Koleksi (UPLM2),0.15,2024
+16,5204,Kabupaten Sumbawa,Ketercukupan Koleksi (UPLM2),0.88,2024
+17,5205,Kabupaten Dompu,Ketercukupan Koleksi (UPLM2),0.23,2024
+18,5206,Kabupaten Bima,Ketercukupan Koleksi (UPLM2),0.07,2024
+19,5207,Kabupaten Sumbawa Barat,Ketercukupan Koleksi (UPLM2),0.22,2024
+20,5208,Kabupaten Lombok Utara,Ketercukupan Koleksi (UPLM2),0.15,2024
+21,5271,Kota Mataram,Ketercukupan Koleksi (UPLM2),0.1,2024
+22,5272,Kota Bima,Ketercukupan Koleksi (UPLM2),0.17,2024
+23,5200,Provinsi Nusa Tenggara Barat,Ketercukupan Tenaga Perpustakaan (UPLM3),0.69,2024
+24,5201,Kabupaten Lombok Barat,Ketercukupan Tenaga Perpustakaan (UPLM3),0.35,2024
+25,5202,Kabupaten Lombok Tengah,Ketercukupan Tenaga Perpustakaan (UPLM3),0.48,2024
+26,5203,Kabupaten Lombok Timur,Ketercukupan Tenaga Perpustakaan (UPLM3),0.58,2024
+27,5204,Kabupaten Sumbawa,Ketercukupan Tenaga Perpustakaan (UPLM3),0.38,2024
+28,5205,Kabupaten Dompu,Ketercukupan Tenaga Perpustakaan (UPLM3),0.12,2024
+29,5206,Kabupaten Bima,Ketercukupan Tenaga Perpustakaan (UPLM3),0.12,2024
+30,5207,Kabupaten Sumbawa Barat,Ketercukupan Tenaga Perpustakaan (UPLM3),1,2024
+31,5208,Kabupaten Lombok Utara,Ketercukupan Tenaga Perpustakaan (UPLM3),1,2024
+32,5271,Kota Mataram,Ketercukupan Tenaga Perpustakaan (UPLM3),1,2024
+33,5272,Kota Bima,Ketercukupan Tenaga Perpustakaan (UPLM3),1,2024
+34,5200,Provinsi Nusa Tenggara Barat,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.17,2024
+35,5201,Kabupaten Lombok Barat,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.02,2024
+36,5202,Kabupaten Lombok Tengah,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.49,2024
+37,5203,Kabupaten Lombok Timur,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.11,2024
+38,5204,Kabupaten Sumbawa,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.02,2024
+39,5205,Kabupaten Dompu,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.03,2024
+40,5206,Kabupaten Bima,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.18,2024
+41,5207,Kabupaten Sumbawa Barat,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.21,2024
+42,5208,Kabupaten Lombok Utara,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.02,2024
+43,5271,Kota Mataram,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.1,2024
+44,5272,Kota Bima,Tingkat Kunjungan Masyarakat/ Hari (UPLM4),0.11,2024
+45,5200,Provinsi Nusa Tenggara Barat,Perpustakaan Ber-snp (UPLM5),1,2024
+46,5201,Kabupaten Lombok Barat,Perpustakaan Ber-snp (UPLM5),1,2024
+47,5202,Kabupaten Lombok Tengah,Perpustakaan Ber-snp (UPLM5),1,2024
+48,5203,Kabupaten Lombok Timur,Perpustakaan Ber-snp (UPLM5),1,2024
+49,5204,Kabupaten Sumbawa,Perpustakaan Ber-snp (UPLM5),1,2024
+50,5205,Kabupaten Dompu,Perpustakaan Ber-snp (UPLM5),1,2024
+51,5206,Kabupaten Bima,Perpustakaan Ber-snp (UPLM5),1,2024
+52,5207,Kabupaten Sumbawa Barat,Perpustakaan Ber-snp (UPLM5),1,2024
+53,5208,Kabupaten Lombok Utara,Perpustakaan Ber-snp (UPLM5),1,2024
+54,5271,Kota Mataram,Perpustakaan Ber-snp (UPLM5),1,2024
+55,5272,Kota Bima,Perpustakaan Ber-snp (UPLM5),1,2024
+56,5200,Provinsi Nusa Tenggara Barat,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.8,2024
+57,5201,Kabupaten Lombok Barat,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.07,2024
+58,5202,Kabupaten Lombok Tengah,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.19,2024
+59,5203,Kabupaten Lombok Timur,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),1,2024
+60,5204,Kabupaten Sumbawa,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.22,2024
+61,5205,Kabupaten Dompu,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.08,2024
+62,5206,Kabupaten Bima,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.03,2024
+63,5207,Kabupaten Sumbawa Barat,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.09,2024
+64,5208,Kabupaten Lombok Utara,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),1,2024
+65,5271,Kota Mataram,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),0.15,2024
+66,5272,Kota Bima,Keterlibatan Masyarakat Di Kegiatan Sosialisasi (UPLM6),1,2024
+67,5200,Provinsi Nusa Tenggara Barat,Anggota Perpustakaan (UPLM7),1,2024
+68,5201,Kabupaten Lombok Barat,Anggota Perpustakaan (UPLM7),1,2024
+69,5202,Kabupaten Lombok Tengah,Anggota Perpustakaan (UPLM7),0.22,2024
+70,5203,Kabupaten Lombok Timur,Anggota Perpustakaan (UPLM7),0.04,2024
+71,5204,Kabupaten Sumbawa,Anggota Perpustakaan (UPLM7),1,2024
+72,5205,Kabupaten Dompu,Anggota Perpustakaan (UPLM7),1,2024
+73,5206,Kabupaten Bima,Anggota Perpustakaan (UPLM7),0.33,2024
+74,5207,Kabupaten Sumbawa Barat,Anggota Perpustakaan (UPLM7),1,2024
+75,5208,Kabupaten Lombok Utara,Anggota Perpustakaan (UPLM7),1,2024
+76,5271,Kota Mataram,Anggota Perpustakaan (UPLM7),1,2024
+77,5272,Kota Bima,Anggota Perpustakaan (UPLM7),1,2024
